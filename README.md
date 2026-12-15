@@ -5,7 +5,7 @@
 # Ex.No:6
   Build a C program to input a student’s marks in three subjects (Math, Science, and English). Calculate the average marks and determine the grade using nested if-else statements with safe floating-point comparisons based on the following grading criteria:
     
-  A: 90 and above
+  A: 90 and above 
   
   B: 75 to 89.99
   
